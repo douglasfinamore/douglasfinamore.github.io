@@ -308,6 +308,7 @@ strong {
     }
 
     .content .pub-summary {
+        contain: inline-size; /* o texto aberto não alarga a coluna */
         margin: 0 0 0.8rem;
         color: var(--text-secondary);
         font-size: 0.95em;

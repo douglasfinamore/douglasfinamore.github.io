@@ -318,6 +318,19 @@ strong {
             margin: 0 0 0.6rem;
         }
 
+    /* Corrigenda: sub-item recuado sob o artigo */
+    .content .pub-erratum {
+        margin: 0 0 1.2rem 1.5rem;
+        padding-left: 0.9rem;
+        border-left: 2px solid var(--accent-primary);
+        font-size: 0.92em;
+        text-align: left;
+    }
+
+        .content .pub-erratum .block-subtitle-alt {
+            margin: 0.1rem 0 0;
+        }
+
 /* ======== SIDEBAR ======== */
 
 /* === Layout === */
